@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .carousel-item img {
+            height: 75vh;
+            object-fit: cover;
+        }
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">La Cuisine</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="home" class="carousel slide mt-5" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#home" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#home" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#home" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="restaurant.jpg" class="d-block w-100" alt="Restaurant Ambiance">
+                <div class="carousel-caption">
+                    <h2>Perfect Ambiance</h2>
+                    <p>The ideal setting for every occasion</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="pizza.jpg" class="d-block w-100" alt="Authentic Flavors">
+                <div class="carousel-caption">
+                    <h2>Authentic Flavors</h2>
+                    <p>Crafted with passion and fresh local ingredients</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="steak.jpg" class="d-block w-100" alt="Fine Dining">
+                <div class="carousel-caption">
+                    <h2>Fine Dining Experience</h2>
+                    <p>Unforgettable dishes prepared by award-winning chefs</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#home" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#home" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <section id="menu" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Our Menu</h2>
+                <p class="text-muted">Discover our chef's finest creations</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="salad.jpg" class="card-img-top" alt="Mediterranean Salad">
+                        <div class="card-body">
+                            <h5 class="card-title">Mediterranean Salad</h5>
+                            <p class="card-text text-muted">Fresh greens, feta cheese, olives, and sun-dried tomatoes with balsamic dressing.</p>
+                            <span class="badge bg-success fs-6">$12.99</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="pizza.jpg" class="card-img-top" alt="Margherita Pizza">
+                        <div class="card-body">
+                            <h5 class="card-title">Margherita Pizza</h5>
+                            <p class="card-text text-muted">Classic Italian pizza with fresh mozzarella, basil, and our signature tomato sauce.</p>
+                            <span class="badge bg-success fs-6">$16.99</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="steak.jpg" class="card-img-top" alt="Grilled Ribeye Steak">
+                        <div class="card-body">
+                            <h5 class="card-title">Grilled Ribeye Steak</h5>
+                            <p class="card-text text-muted">Premium aged beef, grilled to perfection with roasted vegetables and herb butter.</p>
+                            <span class="badge bg-success fs-6">$34.99</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="pasta.jpg" class="card-img-top" alt="Truffle Pasta">
+                        <div class="card-body">
+                            <h5 class="card-title">Truffle Pasta</h5>
+                            <p class="card-text text-muted">Handmade fettuccine with black truffle cream sauce and parmesan shavings.</p>
+                            <span class="badge bg-success fs-6">$22.99</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="salmon.jpg" class="card-img-top" alt="Pan-Seared Salmon">
+                        <div class="card-body">
+                            <h5 class="card-title">Pan-Seared Salmon</h5>
+                            <p class="card-text text-muted">Atlantic salmon with lemon dill sauce, asparagus, and quinoa pilaf.</p>
+                            <span class="badge bg-success fs-6">$28.99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-md-6">
+                    <img src="restaurant.jpg" class="img-fluid rounded shadow" alt="Our Restaurant">
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <span class="text-success fw-bold text-uppercase">Our Restaurant</span>
+                    <h2 class="fw-bold mt-1 mb-3">Our Story</h2>
+                    <p class="text-muted">
+                        Founded in 2015, La Cuisine has been serving exquisite dishes that blend traditional flavors with modern culinary techniques. Our head chef, with over 20 years of experience, creates each dish as a work of art.
+                    </p>
+                    <p class="text-muted">
+                        We source only the freshest, locally-grown ingredients and are committed to sustainable dining practices. Every meal at La Cuisine is an experience to remember.
+                    </p>
+                    <ul class="list-unstyled mb-4">
+                        <li class="mb-2">✓ Fresh local ingredients</li>
+                        <li class="mb-2">✓ Award-winning chef</li>
+                        <li class="mb-2">✓ Cozy atmosphere</li>
+                        <li class="mb-2">✓ Private dining available</li>
+                    </ul>
+                    <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#reservationModal">
+                        Make a Reservation
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="reservationModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Make a Reservation</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="text-muted">Book your table for an unforgettable dining experience</p>
+                    <form>
+                        <div class="mb-3">
+                            <label for="guestName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="guestName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="guestEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="guestEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="resDate" class="form-label">Date</label>
+                            <input type="date" class="form-control" id="resDate" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="guestsCount" class="form-label">Number of Guests</label>
+                            <select class="form-select" id="guestsCount" required>
+                                <option value="">Select guests...</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="4">4 People</option>
+                                <option value="6">6+ People</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Confirm Booking</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact" class="bg-dark text-light pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary">
+                <div class="col-12 col-md-4">
+                    <h5 class="fw-bold mb-3">Location</h5>
+                    <p class="text-secondary mb-1">123 Gourmet Street</p>
+                    <p class="text-secondary mb-2">Gaza City, Palestine</p>
+                    <p class="text-secondary mb-1">Phone: +970 8 123 4567</p>
+                    <p class="text-secondary">Email: info@lacuisine.com</p>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h5 class="fw-bold mb-3">Opening Hours</h5>
+                    <p class="text-secondary mb-1">Monday - Friday: 11:00 AM - 10:00 PM</p>
+                    <p class="text-secondary mb-1">Saturday: 10:00 AM - 11:00 PM</p>
+                    <p class="text-secondary">Sunday: 10:00 AM - 9:00 PM</p>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h5 class="fw-bold mb-3">Follow Us</h5>
+                    <p class="text-secondary">Stay connected for updates and special offers</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-light text-decoration-none">Facebook</a>
+                        <a href="#" class="text-light text-decoration-none">Instagram</a>
+                        <a href="#" class="text-light text-decoration-none">Twitter</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center pt-3 text-secondary small">
+                <p class="mb-0">&copy; 2026 La Cuisine. All rights reserved. | Al-Aqsa University - Web Development 1</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>
